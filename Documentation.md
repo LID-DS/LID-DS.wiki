@@ -29,10 +29,10 @@ example:
     sudo $(which python3.7) main.py 5 30 0 0
     
 starts recording with:
-    * 5sec warmup time
-    * 30sec recording time
-    * 0 not using exploit
-    * 0 not using "realistic" attacker mode
+* 5sec warmup time
+* 30sec recording time
+* 0 not using exploit
+* 0 not using "realistic" attacker mode
 
 ## Extra
 stop:

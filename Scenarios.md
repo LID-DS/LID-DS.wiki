@@ -11,6 +11,9 @@
 | simple | CVE-2019-5418        |      |
 | simple | CVE-2017-7529        |      |
 | simple | CVE-2018-3760        |      |
+| simple | Scenario 12          |      |
+| simple | Scenario 12          |      |
+| simple | Scenario 12          |      |
 
 * scenario 12 (at least from 2019 or newer)
 * scenario 13 (at least from 2019 or newer)

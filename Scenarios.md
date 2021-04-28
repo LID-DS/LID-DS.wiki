@@ -12,7 +12,7 @@ List of todos:
 * CVE-2019-5418 
 * CVE-2017-7529
 * CVE-2018-3760
-* scenario 12
-* scenario 13
-* scenario 14
-* scenario 15
+* scenario 12 (at least from 2019 or newer)
+* scenario 13 (at least from 2019 or newer)
+* scenario 14 (at least from 2019 or newer)
+* scenario 15 (at least from 2019 or newer)

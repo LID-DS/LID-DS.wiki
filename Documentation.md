@@ -1,12 +1,12 @@
-##Documentation:
+## Documentation:
 
-#Prerequesites:
+# Prerequesites:
 
 Install python >= 3.7.5
 
     sudo apt install python3.7
 
-#Installation:
+# Installation:
 
 Run install script
 
@@ -21,7 +21,7 @@ Build images (per scenario)
 
     sudo ./buildimages
 
-#Start recording:
+# Start recording:
 
 argv: 1=warmuptime 2=recordingtime 3=isexploit 4=fullchain
 example: 
@@ -34,7 +34,7 @@ starts recording with:
     0 not using exploit
     0 not using "realistic" attacker mode
 
-#Extra
+# Extra
 stop:
 docker
 

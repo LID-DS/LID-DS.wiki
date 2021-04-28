@@ -7,3 +7,8 @@ List of scenarios:
 * EPS_CWE-434
 * PHP_CWE-434
 * ZipSlip
+
+List of todos:
+* CVE-2019-5418 
+* CVE-2017-7529
+* CVE-2018-3760

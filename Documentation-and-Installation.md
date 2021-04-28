@@ -1,4 +1,4 @@
-# Documentation:
+# Documentation and Installation:
 
 ## Prerequesites:
 

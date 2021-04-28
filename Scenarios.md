@@ -11,13 +11,11 @@
 | simple | CVE-2019-5418        |      |
 | simple | CVE-2017-7529        |      |
 | simple | CVE-2018-3760        |      |
-| simple | Scenario 12          |      |
-| simple | Scenario 12          |      |
-| simple | Scenario 12          |      |
+| multi  | Scenario 12*         |      |
+| multi  | Scenario 13*         |      |
+| multi  | Scenario 14*         |      |
+| multi  | Scenario 15*         |      |
 
-* scenario 12 (at least from 2019 or newer)
-* scenario 13 (at least from 2019 or newer)
-* scenario 14 (at least from 2019 or newer)
-* scenario 15 (at least from 2019 or newer)
+(* at least from 2019 or newer)
 
 [check]: https://upload.wikimedia.org/wikipedia/commons/5/50/Yes_Check_Circle.svg "check"

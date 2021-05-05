@@ -12,3 +12,18 @@
 ## exploit:
 
     exploits Actionview through header manipulation and extracts /etc/passwd
+
+# CVE-2018-3760
+
+## victim:
+
+    Docker image from vulhub rails app with basic CRUD possibilities
+    contains vulnerable sprockets implementation
+
+## normal:
+
+    executes random surfing and CRUD on victim
+
+## exploit:
+
+    exploits sprockets vulnerability CVE-2018-3760 and extracts /etc/passwd

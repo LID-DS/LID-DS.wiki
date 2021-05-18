@@ -8,9 +8,9 @@
 | simple | PHP_CWE-434          | ![check][check] |
 | simple | ZipSlip              | ![check][check] |
 | multi  | CVE-2017-12635_6     | ![check][check] |
-| simple | CVE-2019-5418        |      |
-| simple | CVE-2017-7529        |      |
-| simple | CVE-2018-3760        |      |
+| simple | CVE-2019-5418        | ![check][check] |
+| simple | CVE-2017-7529        | ![check][check] |
+| simple | CVE-2018-3760        | ![check][check] |
 | multi  | Scenario 12*         |      |
 | multi  | Scenario 13*         |      |
 | multi  | Scenario 14*         |      |

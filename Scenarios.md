@@ -11,7 +11,7 @@
 | simple | CVE-2019-5418        | ![check][check] |                     |
 | simple | CVE-2017-7529        | ![check][check] |                     |
 | simple | CVE-2018-3760        | ![check][check] |                     |
-| multi  | Scenario 12*         |      |                     |
+| multi  | CVE-2020-23839       | ![check][check] |                     |
 | multi  | Scenario 13*         |      |                     |
 | multi  | Scenario 14*         |      |                     |
 | multi  | Scenario 15*         |      |                     |

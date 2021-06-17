@@ -12,6 +12,8 @@ Run install script
 
     sudo ./install.sh
 
+Note: if you are using Secure Boot sysdig might not be added to trusted software yet, reinstalling it from packages comes with an automated handler for that
+
 Install python requirements
 
     python3.7 -m pip install -r requirements.txt

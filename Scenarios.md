@@ -12,8 +12,8 @@
 | simple | CVE-2017-7529        | ![check][check] | [link](https://github.com/LID-DS/LID-DS/tree/master/scenarios/CVE-2017-7529)                    |
 | simple | CVE-2018-3760        | ![check][check] | [link](https://github.com/LID-DS/LID-DS/tree/master/scenarios/CVE-2018-3760)                    |
 | multi  | CVE-2020-23839       | ![check][check] | [link](https://github.com/LID-DS/LID-DS/tree/master/scenarios/CVE-2020-23839)                   |
-| multi  | Juiceshop            | ! | [link]()                    |
-| multi  | CVE-2020-9484        | ![check]  | [link]()                    |
+| multi  | Juiceshop            |  | [link]()                    |
+| multi  | CVE-2020-9484        |  | [link]()                    |
 | multi  | CVE-2020-13942       | ![check][check] | [link](https://github.com/LID-DS/LID-DS/tree/master/scenarios/CVE-2020-13942)                    |
 
 (* at least from 2019 or newer)

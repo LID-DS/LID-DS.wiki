@@ -12,7 +12,7 @@ Run install script
 
     sudo ./install.sh
 
-:warning: Note: if you are using Secure Boot sysdig might not be added to trusted software yet, reinstalling it from packages comes with an automated handler for that :warning:
+:warning: Note: if Secure Boot is enabled on your system sysdig might not be added to trusted software yet, reinstalling it from packages comes with an automated handler for that ([Link to official sysdig installation docs](https://github.com/draios/sysdig/wiki/How-to-Install-Sysdig-for-Linux)
 
 
 Install python requirements

@@ -10,7 +10,7 @@
 
 ## Run intrusion detection on the data:
 * [IDS example](https://github.com/LID-DS/LID-DS/wiki/ids_example)
-* [LID-DS Building Blocks](https://github.com/LID-DS/LID-DS/wiki/building_blocks)
+* [LID-DS Building Blocks](https://github.com/LID-DS/LID-DS/wiki/Building-Blocks)
 
 ## The Recording Framework:
 * [LID-DS-2021 Recording Framework: Documentation](https://github.com/LID-DS/LID-DS/wiki/LID-DS-Recording-Framework:-Documentation-and-Installation)

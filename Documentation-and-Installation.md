@@ -22,7 +22,7 @@ Install python requirements
 
 Build images (per scenario)
 
-    sudo ./buildimages
+    sudo ./build_images.sh
 
 ## Start recording:
 

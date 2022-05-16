@@ -16,6 +16,5 @@
 | multi  | Juiceshop            | ![check][check] | [link](https://github.com/LID-DS/LID-DS/tree/master/scenarios/Juice-Shop)                    |
 | multi  | CVE-2020-13942       | ![check][check] | [link](https://github.com/LID-DS/LID-DS/tree/master/scenarios/CVE-2020-13942) |                
 
-(* at least from 2019 or newer)
 
 [check]: https://upload.wikimedia.org/wikipedia/commons/5/50/Yes_Check_Circle.svg "check"

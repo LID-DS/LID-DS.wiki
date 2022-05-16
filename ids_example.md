@@ -85,5 +85,7 @@ Using the above configuration should lead to the following result.
  'true_negatives': 847527,
  'true_positives': 201535}
 ```
-
+The corresponding anomaly score plots should look like the following one.
+The red areas in the lower part are those where an attack is expected.
+![figure_2022-05-16_13-13-34](https://user-images.githubusercontent.com/17045229/168583829-d177e6c8-826d-43d0-a59e-b7c85ef53811.png)
 

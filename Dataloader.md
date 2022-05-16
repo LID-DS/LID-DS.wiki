@@ -6,7 +6,7 @@ here is a simple example how to use the LID-DS dataloader with LID-DS-2019 or LI
 # import
 from dataloader.dataloader_factory import dataloader_factory
 
-# example
+# iterate the data
 dataloader = dataloader_factory(path_to_scenario)
 
 for recording in dataloader.training_data():

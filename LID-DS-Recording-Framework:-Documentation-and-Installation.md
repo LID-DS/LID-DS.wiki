@@ -1,10 +1,10 @@
 # LID-DS Recording Framework: Documentation and Installation:
 
 ## Prerequesites:
-
-Install python >= 3.7.5
-
-    sudo apt install python3.7
+* Sysdig (https://sysdig.com/opensource)
+* Docker (https://www.docker.com)
+* Install python >= 3.7.5
+  * `sudo apt install python3.7`
 
 ## Installation:
 

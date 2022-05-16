@@ -1,4 +1,4 @@
-# Documentation and Installation:
+# LID-DS Recording Framework: Documentation and Installation:
 
 ## Prerequesites:
 
@@ -38,11 +38,9 @@ starts recording with:
 * 0 not using "realistic" attacker mode
 
 ## Extra
-stop:
-docker
-
-    sudo docker stop $(sudo docker ps -aq)
-
-    sudo docker stop $(sudo docker ps -a -q) && sudo docker rm $(sudo docker ps -a -q)
-
-    sudo docker network prune
+some useful command for docker:
+```
+sudo docker stop $(sudo docker ps -aq)
+sudo docker stop $(sudo docker ps -a -q) && sudo docker rm $(sudo docker ps -a -q)
+sudo docker network prune
+```

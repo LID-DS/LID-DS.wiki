@@ -1,5 +1,5 @@
 - see file https://github.com/LID-DS/LID-DS/blob/master/algorithms/example_main.py 
-Here we will go through and explain this file.
+- Here we will go through and explain this file.
 
 at first some import we need here:
 ```python
